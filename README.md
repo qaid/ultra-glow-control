@@ -31,4 +31,8 @@ Launch it from `~/Applications` (or double-click the built `.app`). It lives in 
 
 ## How it works
 
-The Litra Glow is a vendor-defined HID device (VID `046d` / PID `c900`). Control is via 20-byte HID output reports on the `0xff43` usage-page interface. Protocol credit: [timrogers/litra](https://github.com/timrogers/litra) and [kharyam/litra-driver](https://github.com/kharyam/litra-driver). Full byte-level notes live in `AGENTS.md`.
+The Litra Glow is a vendor-defined HID device (VID `046d` / PID `c900`). Control is via 20-byte HID output reports on the `0xff43` usage-page interface. Protocol credit: [timrogers/litra](https://github.com/timrogers/litra) and [kharyam/litra-driver](https://github.com/kharyam/litra-driver). The Swift code in this repository is its own; it uses only the protocol facts from those two projects. Full byte-level notes live in `AGENTS.md`.
+
+## License
+
+MIT. See `LICENSE`.
